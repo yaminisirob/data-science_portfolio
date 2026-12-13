@@ -18,14 +18,14 @@ My interests lie at the intersection of data science, machine learning, economet
 - **Data Analytics:** Exploratory Data Analysis, Data Cleaning, Data Integration, Data Transformation, Data Validation, Data Visualization
 
 ## Selected Projects
+### 1. Econometric Replication: Family Planning and Reproductive Health Outcomes
 
-### 1. Stroke Risk Prediction
+**UCLA | Applied Econometrics**
 
-**UC Berkeley | Machine Learning & Artificial Intelligence**
+Replicated selected empirical findings from a published research study examining the effects of a family planning intervention on contraceptive use and pregnancy outcomes. Applied regression analysis and survival analysis to reproduce published findings and evaluate their consistency, economic interpretation, and policy implications.
 
-Developed a weighted random forest classifier to predict stroke risk using an imbalanced healthcare dataset. Applied data preprocessing, feature encoding, predictive modeling, and model evaluation techniques.
+**Key Skills:** Python, Econometrics, Survival Analysis, Statistical Modeling, Reproducible Research
 
-**Key Skills:** Python, Machine Learning, Classification, Feature Engineering, Model Evaluation
 
 ### 2. Financial Market Volatility
 
@@ -34,6 +34,7 @@ Developed a weighted random forest classifier to predict stroke risk using an im
 Investigated relationships between macroeconomic indicators and financial market volatility using historical S&P 500 returns and macroeconomic time-series data. Applied statistical modeling, multivariate regression, and econometric methods to examine financial market behavior.
 
 **Key Skills:** Python, Financial Analytics, Econometrics, Statistical Modeling, Time-Series Analysis
+
 
 ### 3. Insurance Coverage and Maternal Health Disparities
 
@@ -45,13 +46,14 @@ Published in the UC Merced Undergraduate Research Journal in 2025.
 
 **Key Skills:** Stata, Large-Scale Data Analysis, Econometrics, Statistical Inference, Quantitative Research
 
-### 4. Econometric Replication: Family Planning and Reproductive Health Outcomes
 
-**UCLA | Applied Econometrics**
+### 4. Stroke Risk Prediction
 
-Replicated selected empirical findings from a published research study examining the effects of a family planning intervention on contraceptive use and pregnancy outcomes. Applied regression analysis and survival analysis to reproduce published findings and evaluate their consistency, economic interpretation, and policy implications.
+**UC Berkeley | Machine Learning & Artificial Intelligence**
 
-**Key Skills:** Python, Econometrics, Survival Analysis, Statistical Modeling, Reproducible Research
+Developed a weighted random forest classifier to predict stroke risk using an imbalanced healthcare dataset. Applied data preprocessing, feature encoding, predictive modeling, and model evaluation techniques.
+
+**Key Skills:** Python, Machine Learning, Classification, Feature Engineering, Model Evaluation
 
 ## Education & Certifications
 
