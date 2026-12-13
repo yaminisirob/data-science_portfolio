@@ -1,30 +1,33 @@
-# Financial Market Volatility: An Econometric Analysis
+# Stroke Risk Prediction: A Machine Learning Analysis
 
-**University of California, Los Angeles | Master of Quantitative Economics**
+**University of California, Berkeley | Professional Certificate in Machine Learning and Artificial Intelligence**
 
-This project investigates the relationship between macroeconomic conditions and financial market volatility using historical S&P 500 returns and macroeconomic time-series data from 2000–2014. The analysis applies Python-based statistical modeling and econometric methods to examine how economic indicators are associated with fluctuations in financial markets.
+This project explores the application of supervised machine learning techniques to predict stroke risk using demographic, clinical, and lifestyle characteristics. The analysis addresses the challenges of imbalanced healthcare datasets through data preprocessing, predictive modeling, and comprehensive model evaluation.
 
 ## Research Objective
 
-Evaluate the relationship between financial market volatility and key macroeconomic indicators, including inflation, unemployment, consumer confidence, GDP, and the federal funds rate.
+Develop and evaluate a machine learning classification model capable of identifying individuals at elevated risk of stroke while addressing class imbalance and minimizing misclassification.
 
 ## Methodology
 
-- Extracted, cleaned, transformed, and integrated financial and macroeconomic datasets from multiple sources.
-- Constructed monthly volatility measures using historical daily S&P 500 returns.
-- Conducted exploratory data analysis and time-series visualization.
-- Applied multivariate regression and statistical modeling to examine relationships between macroeconomic indicators and market volatility.
-- Evaluated model specifications and conducted multicollinearity diagnostics.
-- Interpreted empirical findings through statistical analysis, data visualizations, and analytical reporting.
+- Conducted exploratory data analysis to examine feature distributions, relationships, and class imbalance.
+- Applied data cleaning, missing value imputation, and categorical feature encoding to prepare data for machine learning.
+- Developed a weighted random forest classifier using Python and scikit-learn to address class imbalance.
+- Evaluated predictive performance using precision, recall, F1-score, and precision-recall area under the curve (PR-AUC).
+- Examined the trade-offs between identifying high-risk individuals and minimizing false-positive predictions.
+- Communicated analytical findings through data visualizations and model performance comparisons.
 
 ## Technical Skills
 
-- **Programming:** Python, Pandas, NumPy, Matplotlib
-- **Quantitative Methods:** Econometrics, Statistical Modeling, Multivariate Regression, Time-Series Analysis
-- **Data Analytics:** Data Cleaning, Data Integration, Data Transformation, Exploratory Data Analysis, Data Visualization
-- **Financial Analytics:** Market Volatility, Financial Risk Analysis, Macroeconomic Analysis
+- **Programming:** Python, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn
+- **Machine Learning:** Supervised Learning, Predictive Modeling, Classification, Random Forest, Class Imbalance, Model Evaluation
+- **Data Analytics:** Exploratory Data Analysis, Feature Engineering, Data Preprocessing, Missing Value Imputation, Data Visualization
+- **Evaluation Metrics:** Precision, Recall, F1-score, PR-AUC
+
+## Key Takeaway
+
+This project demonstrates the importance of selecting appropriate machine learning techniques and evaluation metrics when working with imbalanced healthcare datasets, where traditional accuracy measures may provide a misleading representation of model performance.
 
 ## Project Files
 
-- **Jupyter Notebook:** Python implementation, data analysis, regression models, and visualizations.
-- **Research Report:** Detailed methodology, empirical results, economic interpretation, and conclusions.
+- **Research Report:** Detailed methodology, model evaluation, visualizations, and conclusions.
